@@ -38,7 +38,9 @@ AcadHomepage
 1. 配置谷歌学术引用爬虫：
     1. 在你的谷歌学术引用页面的url里找到你的谷歌学术ID：例如，在url https://scholar.google.com/citations?user=SCHOLAR_ID 中，`SCHOLAR_ID`部分即为你的谷歌学术ID。
     1. 在github本仓库页面的`Settings -> Secrets -> Actions -> New repository secret`中，添加`GOOGLE_SCHOLAR_ID`变量：`name=GOOGLE_SCHOLAR_ID`、`value=SCHOLAR_ID`。
-    1. 在仓库 Actions 中启用 `Get Citation Data`。该任务将引用数据和徽章发布到 `google-scholar-stats` 分支，每天 08:00 UTC、手动点击 **Run workflow** 或 `main` 上的抓取程序/workflow 代码变更时运行，普通网页编辑不触发抓取。遇到 Scholar 限流或临时网络故障时，会明确警告“本次未更新”并跳过发布，保留之前的数据和更新时间；配置或解析错误仍会使任务失败。
+    1. 建议为 GitHub Actions 添加仓库密钥 `SERPAPI_API_KEY`，以避免谷歌学术对数据中心 IP 的 HTTP 403/429 限制。论文少于 100 篇的主页通常每天只需查询一次，远低于 [SerpApi 免费套餐](https://serpapi.com/pricing)每月 250 次的额度。未配置该密钥时，程序会直接访问谷歌学术。
+    1. 在仓库 Actions 中启用 `Get Citation Data`。该任务将引用数据和徽章发布到 `google-scholar-stats` 分支，每天 08:00 UTC、手动点击 **Run workflow** 或 `main` 上的抓取程序或工作流代码变更时运行。访问受限或服务暂时不可用时，工作流会报错并以失败结束，保留已发布的数据和更新时间。
+    1. 离线导入时，在本地设置 `GOOGLE_SCHOLAR_ID` 或使用 `--scholar-id YOUR_ID` 指定作者，然后运行 `python google_scholar_crawler/main.py --from-html <saved_profile.html>`。如有多页，请按顺序传入所有已保存的 HTML 文件。JSON 文件默认写入 `results/`。
 1. 使用 [favicon-generator](https://redketchup.io/favicon-generator)生成favicon（网页icon文件），并下载所有文件到`REPO/images`。
 1. 修改主页配置文件[_config.yml](../_config.yml):
     1. `title`: 主页标题

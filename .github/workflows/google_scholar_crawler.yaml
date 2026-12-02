@@ -38,6 +38,7 @@ jobs:
       run: python main.py
       env:
         GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
+        SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
     - name: Publish citation data
       if: steps.fetch.outputs.updated == 'true'
       working-directory: google_scholar_crawler/results

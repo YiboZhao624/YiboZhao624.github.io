@@ -1,0 +1,164 @@
+{
+  "scholar_id": "gaDH26EAAAAJ",
+  "name": "Yibo Zhao",
+  "publications": {
+    "gaDH26EAAAAJ:Y0pCki6q_DkC": {
+      "author_pub_id": "gaDH26EAAAAJ:Y0pCki6q_DkC",
+      "bib": {
+        "title": "E^ 2GraphRAG: Streamlining Graph-based RAG for High Efficiency and Effectiveness",
+        "pub_year": "2025"
+      },
+      "num_citations": 50,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5185542536376214026"
+    },
+    "gaDH26EAAAAJ:9yKSN-GCB0IC": {
+      "author_pub_id": "gaDH26EAAAAJ:9yKSN-GCB0IC",
+      "bib": {
+        "title": "Enhancing LLM-based Hatred and Toxicity Detection with Meta-Toxic Knowledge Graph",
+        "pub_year": "2025"
+      },
+      "num_citations": 22,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13750696672745078620"
+    },
+    "gaDH26EAAAAJ:Se3iqnhoufwC": {
+      "author_pub_id": "gaDH26EAAAAJ:Se3iqnhoufwC",
+      "bib": {
+        "title": "Skill0. 5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning",
+        "pub_year": "2026"
+      },
+      "num_citations": 16,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7249109917223428229"
+    },
+    "gaDH26EAAAAJ:5nxA0vEk-isC": {
+      "author_pub_id": "gaDH26EAAAAJ:5nxA0vEk-isC",
+      "bib": {
+        "title": "Intern-S2-preview: scientific agentic foundation model",
+        "pub_year": "2026"
+      },
+      "num_citations": 11,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1736996326311881334"
+    },
+    "gaDH26EAAAAJ:YsMSGLbcyi4C": {
+      "author_pub_id": "gaDH26EAAAAJ:YsMSGLbcyi4C",
+      "bib": {
+        "title": "APEX: Academic Poster Editing Agentic Expert",
+        "pub_year": "2026"
+      },
+      "num_citations": 11,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10191819592514044361"
+    },
+    "gaDH26EAAAAJ:eQOLeE2rZwMC": {
+      "author_pub_id": "gaDH26EAAAAJ:eQOLeE2rZwMC",
+      "bib": {
+        "title": "Grace: Reinforcement learning for grounded response and abstention under contextual evidence",
+        "pub_year": "2026"
+      },
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4083307747394795523"
+    },
+    "gaDH26EAAAAJ:Tyk-4Ss8FVUC": {
+      "author_pub_id": "gaDH26EAAAAJ:Tyk-4Ss8FVUC",
+      "bib": {
+        "title": "Human Cognition Inspired RAG with Knowledge Graph for Complex Problem Solving",
+        "pub_year": "2025"
+      },
+      "num_citations": 9,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1705094316088852677"
+    },
+    "gaDH26EAAAAJ:hqOjcs7Dif8C": {
+      "author_pub_id": "gaDH26EAAAAJ:hqOjcs7Dif8C",
+      "bib": {
+        "title": "Lazymem: Retrieve broadly, construct selectively for efficient long-term agent memory",
+        "pub_year": "2026"
+      },
+      "num_citations": 7,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16389257639627801451"
+    },
+    "gaDH26EAAAAJ:ufrVoPGSRksC": {
+      "author_pub_id": "gaDH26EAAAAJ:ufrVoPGSRksC",
+      "bib": {
+        "title": "Os-themis: A scalable critic framework for generalist gui rewards",
+        "pub_year": "2026"
+      },
+      "num_citations": 7,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11370276691425309229"
+    },
+    "gaDH26EAAAAJ:W7OEmFMy1HYC": {
+      "author_pub_id": "gaDH26EAAAAJ:W7OEmFMy1HYC",
+      "bib": {
+        "title": "Text Detoxification: Data Efficiency, Semantic Preservation and Model Generalization",
+        "pub_year": "2025"
+      },
+      "num_citations": 5,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8165769113312069782"
+    },
+    "gaDH26EAAAAJ:0EnyYjriUFMC": {
+      "author_pub_id": "gaDH26EAAAAJ:0EnyYjriUFMC",
+      "bib": {
+        "title": "MacAgentBench: Benchmarking AI Agents on Real-World macOS Desktop",
+        "pub_year": "2026"
+      },
+      "num_citations": 4,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=354738535763719077"
+    },
+    "gaDH26EAAAAJ:UebtZRa9Y70C": {
+      "author_pub_id": "gaDH26EAAAAJ:UebtZRa9Y70C",
+      "bib": {
+        "title": "Think Big, Search Small: Where Capacity Matters in Hierarchical Search Agents?",
+        "pub_year": "2026"
+      },
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=8233170223169729899"
+    },
+    "gaDH26EAAAAJ:WF5omc3nYNoC": {
+      "author_pub_id": "gaDH26EAAAAJ:WF5omc3nYNoC",
+      "bib": {
+        "title": "RATE: Reviewer Profiling and Annotation-free Training for Expertise Ranking in Peer Review Systems",
+        "pub_year": "2026"
+      },
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15307930075734300299"
+    },
+    "gaDH26EAAAAJ:_FxGoFyzp5QC": {
+      "author_pub_id": "gaDH26EAAAAJ:_FxGoFyzp5QC",
+      "bib": {
+        "title": "Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?",
+        "pub_year": "2026"
+      },
+      "num_citations": 2,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1840154597392725257"
+    },
+    "gaDH26EAAAAJ:roLk4NBRz8UC": {
+      "author_pub_id": "gaDH26EAAAAJ:roLk4NBRz8UC",
+      "bib": {
+        "title": "Beyond Chunk-Local Extraction: Cross-Chunk Graph Augmentation for GraphRAG",
+        "pub_year": "2026"
+      },
+      "num_citations": 1,
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12877723024935906635"
+    },
+    "gaDH26EAAAAJ:kNdYIx-mwKoC": {
+      "author_pub_id": "gaDH26EAAAAJ:kNdYIx-mwKoC",
+      "bib": {
+        "title": "Not Every Token Is Worth Distilling: Selective Supervision for Direct-OPD",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    },
+    "gaDH26EAAAAJ:LkGwnXOMwfcC": {
+      "author_pub_id": "gaDH26EAAAAJ:LkGwnXOMwfcC",
+      "bib": {
+        "title": "MERIT: Matching Expertise via Rubric-Informed Training for Reviewer Assignment",
+        "pub_year": "2026"
+      },
+      "num_citations": 0
+    }
+  },
+  "citedby": 158,
+  "citedby5y": 158,
+  "hindex": 7,
+  "hindex5y": 7,
+  "i10index": 5,
+  "i10index5y": 5,
+  "updated": "2026-12-05T17:00:10.238711+00:00"
+}

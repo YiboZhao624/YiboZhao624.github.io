@@ -41,6 +41,11 @@
 @import "print";
 @import "blog";
 
+// Keep section titles below the fixed navigation on direct fragment links.
+.page__content h1[id] {
+    scroll-margin-top: 24px;
+}
+
 .phd-banner {
     margin: 0 0 1.25em;
     padding: 1em 1.2em;
@@ -63,6 +68,35 @@
     &__links {
         display: inline-block;
         white-space: nowrap;
+    }
+}
+
+.paper-links {
+    white-space: nowrap;
+    line-height: 1;
+
+    a {
+        padding: 2px 3px;
+        border-radius: 5px;
+        color: #24292f;
+        text-decoration: none;
+        font-size: 18px;
+
+        &:hover, &:focus-visible {
+            background: #e8eef5;
+            text-decoration: none;
+        }
+    }
+
+    i {
+        display: inline;
+        vertical-align: middle;
+    }
+
+    img {
+        vertical-align: middle;
+        width: 23px;
+        height: 23px;
     }
 }
 

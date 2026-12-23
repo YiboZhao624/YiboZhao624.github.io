@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yibo Zhao"
-description              : ""
+description              : "Yibo Zhao is a master's student at East China Normal University studying retrieval, language agents, reinforcement learning, and distillation."
 repository               : "YiboZhao624/YiboZhao624.github.io"
 google_scholar_stats_use_cdn : false
 
@@ -27,7 +27,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yibo Zhao"
   avatar           : "images/person.jpg"
-  bio              : "Post-graduate Student, East China Normal University"
+  bio              : "Master's Student, East China Normal University"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 

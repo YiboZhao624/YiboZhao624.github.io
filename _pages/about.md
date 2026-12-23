@@ -19,57 +19,56 @@ redirect_from:
 
 <aside class="phd-banner" aria-label="Ph.D. opportunities">
   <strong class="phd-banner__title"><span aria-hidden="true">🎓</span> Seeking Ph.D. opportunities for Fall 2027</strong>
-  <p>I’d love to connect with prospective advisors whose research aligns with mine. <span class="phd-banner__links"><a href="mailto:{{ site.author.email }}">Email</a> <span aria-hidden="true">·</span> <a href="{{ '/cv/' | relative_url }}">Resume</a></span></p>
+  <p>I’d love to connect with prospective advisors whose research aligns with mine. <span class="phd-banner__links"><a href="mailto:{{ site.author.email }}">Email</a> <span aria-hidden="true">·</span> <a href="{{ '/cv/' | relative_url }}" target="_self">CV</a></span></p>
 </aside>
 
-I am a third-year graduate student at the School of Data Science and Engineering, East China Normal University, advised by [Prof. Xiang Li](https://lixiang3776.github.io/) in the PLANING (graPh mining and LANguage processING) lab.
+I am a third-year master’s student at the School of Data Science and Engineering, East China Normal University, advised by [Prof. Xiang Li](https://lixiang3776.github.io/) in the PLANING (graPh mining and LANguage processING) lab.
 
-My research explores how language models and agents can **acquire external information, use it effectively, and learn from experience to solve future tasks**. My work follows three connected directions:
+My research interests lie in **LLM post-training and language agents**.
 
-- **Acquiring external information.** I develop methods for organizing knowledge, retrieving relevant evidence, and matching expertise to task needs, spanning knowledge-graph retrieval ([MetaTox](https://arxiv.org/abs/2412.15268), [E$^2$GraphRAG](https://arxiv.org/abs/2505.24226), [CogGRAG](https://arxiv.org/abs/2503.06567), [CrossAug](https://arxiv.org/abs/2605.28004)) and expert matching ([RATE](https://arxiv.org/abs/2601.19637), [MERIT](https://arxiv.org/abs/2605.27865)).
-- **Learning to use information in tasks.** I study how training and agent design help models reason with evidence and use search to solve tasks: [GRACE](https://arxiv.org/abs/2601.04525), [Search Agent Review](https://arxiv.org/abs/2605.27881), and [Think Big, Search Small](https://arxiv.org/abs/2607.07548).
-- **Distilling experience for future tasks.** I study how models and agents turn experience into reusable knowledge and capabilities for future problem solving: [Skill0.5](https://arxiv.org/abs/2605.28424), [LazyMem](https://arxiv.org/abs/2607.22690), and [S$^2$D-OPD](https://arxiv.org/abs/2609.29142).
+**What makes information and feedback useful, and how can agents leverage them for continual improvement?**
 
-★★★ Feel free to reach out to me for academic discussions and collaborations!
+- **Information acquisition.** How can we [retrieve relevant evidence](https://arxiv.org/abs/2505.24226) from large document collections while keeping indexing and search costs low?
+- **Agent learning.** How much does search performance depend on [the training environment and reward signal](https://arxiv.org/abs/2605.27881), and how much on [the division of labor among agents](https://arxiv.org/abs/2607.07548)?
+- **Learning from experience.** Which details from past interactions are [worth recalling](https://arxiv.org/abs/2607.22690), and which signals from a teacher are [worth distilling](https://arxiv.org/abs/2609.29142)?
 
-<span class='anchor' id='publications'></span>
+★★★ My interests extend well beyond these topics. Whether you’re up for a quick chat or want to dive into a research project together, I’d love to hear from you!
 
 # 🔥 News
-- *2026.10* 🌱🌱 My work has surpassed **100 citations** on [Google Scholar](https://scholar.google.com/citations?user=gaDH26EAAAAJ&hl=en). A milestone—keep moving!
-- *2026.09* 🎉🎉 A new paper, [Not Every Token Is Worth Distilling](https://arxiv.org/abs/2609.29142), is out on arXiv. Enjoy!
-- *2026.05* 🎉🎉 4 new papers released on ArXiv, enjoy!
-- *2026.04* 🔥🔥 Our work RATE is accepted by ACL 2026, see you in CA!
-- *2026.01* 🎊🎊 Happy New Year! A recent work GRACE has been released on ArXiv!
-<!--- *2025.11* 🎉🎉 Our work CogRAG is Accepted by AAAI 2026, see you in Singapore! -->
-<!--- *2025.08* 🔥🔥 A new work on Text Detoxification has been accepted by EMNLP 2025 main conference! See you in Suzhou, China! -->
-<!--- *2025.07* 🔥🔥 E$^2$GraphRAG has received 100 stars on [GitHub](https://github.com/YiboZhao624/E-2GraphRAG)! -->
+
+- *2026.10* **EMNLP 2026** featured four of our papers, with [MERIT](https://aclanthology.org/2026.emnlp-main.2227/) and [MacAgentBench](https://aclanthology.org/2026.emnlp-main.2451/) in the main conference and [APEX](https://aclanthology.org/2026.findings-emnlp.2283/) and [Skill0.5](https://aclanthology.org/2026.findings-emnlp.917/) in Findings.
+- *2026.10* 🌱 My work passed **100 citations** on [Google Scholar](https://scholar.google.com/citations?user=gaDH26EAAAAJ&hl=en).
+- *2026.09* We released [S²D-OPD](https://arxiv.org/abs/2609.29142), a selective approach to on-policy distillation.
+
 {% include_relative includes/pub.md %}
 
-# 📖 Educations
-- *2024.09 - now*, Post-graduate student, Data Science and Engineering, East China Normal University  <img src='./images/logos/ecnu.png' style='width: 2.3em;'>
-- *2020.09 - 2024.06*, Undergraduate, School of Communication, East China Normal University.  <img src='./images/logos/ecnu.png' style='width: 2.3em;'>
+# 📖 Education
 
-
-<!-- # 💬 Invited Talks
-- *2021.06*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) -->
-
+- *Sep 2024 – Present* · **East China Normal University** <img src="/images/logos/ecnu.png" alt="" style="width: 2.3em;"> <br>
+  M.Eng. in Big Data Technology and Engineering, School of Data Science and Engineering. Expected graduation in June 2027.
+- *Sep 2020 – Jun 2024* · **East China Normal University** <img src="/images/logos/ecnu.png" alt="" style="width: 2.3em;"> <br>
+  Dual degree in Journalism (B.A.) and Data Science (B.Eng.), School of Communication.
 
 # 💻 Internships
-- *2025.12 - 2026.09* Post-training Intern, LLM Center, AI Lab <img src='./images/logos/AILAB.png' style='width: 3em;'>, Shanghai, China. Mentor: [Zichen Ding](https://heroding77.github.io/).
 
-<span class='anchor' id='teaching'></span>
+- *Dec 2025 – Sep 2026* · **Shanghai AI Laboratory**&nbsp;<img src="/images/logos/AILAB.png" alt="" style="width: 3em;"> <br>
+  Research Intern in Post-Training, LLM Center, mentored by [Zichen Ding](https://heroding77.github.io/). <br>
+  I led a [controlled study of search-agent training](https://arxiv.org/abs/2605.27881), contributed to [OS-Themis](https://arxiv.org/abs/2603.19191), and processed GUI data for [Intern-S2-Preview](https://arxiv.org/abs/2608.13505).
+
+# 🏆 Honors & Awards
+
+- *2025–2026* · National Scholarship (Graduate Students)
+- *2024–2025* · Bold Exploration Corporate Scholarship
 
 # 📚 Teaching
+{: #teaching}
 
-- *2026–2027 Fall and 2025–2026 Fall*, Teaching Assistant, **Contemporary Artificial Intelligence** (undergraduate level), East China Normal University (ECNU), China.
-
-<span class='anchor' id='service'></span>
+- *Fall 2026 and Fall 2025* · Teaching Assistant, **Contemporary Artificial Intelligence** (undergraduate), East China Normal University.
 
 # 🔍 Service
+{: #service}
 
-- I serve(d) as a **reviewer** for the following venues:
-  - ICLR 2027, WWW 2027, KDD 2027 (Cycle 1), COLM 2026, ACL Rolling Review (ARR).
+- **Reviewer** · ICLR 2027, WWW 2027, KDD 2027 (Cycle 1), COLM 2026, ACL Rolling Review (ARR).
 
 # 🎲 Fun Facts
 
@@ -80,6 +79,7 @@ My research explores how language models and agents can **acquire external infor
 
 <script>
 const funFacts = [
+  "🚲 At 3 a.m. on January 1, 2021, I hopped on a shared bike in Wujiaochang and rode all the way back to ECNU’s Minhang campus. It took me about four hours.",
   "🎤 I'm a Hip-hop fan. My favourite rappers are Kendrick Lamar, Mac Ova Seas, and Asen.",
   "🏀 I'm an NBA fan. Let's go Blazers!",
   "🗣️ I'm a Chinese debater, and used to be the leader of the ECNU School of Communication Debate Team.",

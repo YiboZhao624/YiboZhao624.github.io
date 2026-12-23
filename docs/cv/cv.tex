@@ -1,0 +1,190 @@
+% Regenerate files/cv-page-1.webp and files/cv-page-2.webp from the PDF when updating this CV.
+% Website CV. Compile with XeLaTeX from the repository root using xelatex -output-directory=files docs/cv/cv.tex
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{LibertinusSerif-Regular.otf}[
+  BoldFont=LibertinusSerif-Semibold.otf,
+  ItalicFont=LibertinusSerif-Italic.otf,
+  BoldItalicFont=LibertinusSerif-SemiboldItalic.otf,
+  Ligatures=TeX]
+\newfontfamily\namefont{LibertinusSerifDisplay-Regular.otf}
+\usepackage[a4paper,left=19mm,right=19mm,top=14mm,bottom=16mm]{geometry}
+\usepackage{xcolor,fancyhdr,needspace,ragged2e,enumitem}
+\usepackage[normalem]{ulem}
+\definecolor{accent}{HTML}{252B30}
+\definecolor{muted}{HTML}{566069}
+\definecolor{rulegray}{HTML}{A5ACB1}
+\definecolor{linkblue}{HTML}{245B78}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue,pdfauthor={Yibo Zhao},pdftitle={Yibo Zhao - Academic Curriculum Vitae}]{hyperref}
+
+% Shared topic vocabulary: inline highlights and paper tags use identical labels.
+\definecolor{ragink}{HTML}{245B78}
+\definecolor{ragbg}{HTML}{EAF1F5}
+\definecolor{retrievalink}{HTML}{426477}
+\definecolor{retrievalbg}{HTML}{EDF2F4}
+\definecolor{graphink}{HTML}{31548A}
+\definecolor{graphbg}{HTML}{E9EEF8}
+\newcommand{\tagretrieval}{\cvtag{retrievalink}{retrievalbg}{Retrieval}}
+\newcommand{\taggraph}{\cvtag{graphink}{graphbg}{GraphRAG}}
+\definecolor{agentink}{HTML}{28695C}
+\definecolor{agentbg}{HTML}{EAF3EF}
+\definecolor{rlink}{HTML}{73507A}
+\definecolor{rlbg}{HTML}{F3EDF4}
+\definecolor{distillink}{HTML}{505B87}
+\definecolor{distillbg}{HTML}{EDF0F7}
+\definecolor{robustink}{HTML}{855628}
+\definecolor{robustbg}{HTML}{F8F0E6}
+\definecolor{expertink}{HTML}{59665C}
+\definecolor{expertbg}{HTML}{EDF1EC}
+\newcommand{\tagfontsize}{7.8}
+\newcommand{\cvtag}[3]{\begingroup\setlength{\fboxsep}{1.6pt}%
+  \colorbox{#2}{\fontsize{\tagfontsize}{9.5}\selectfont\upshape\mdseries\color{#1}\rule[-2.5pt]{0pt}{9.5pt}#3}\endgroup}
+\newcommand{\tagrag}{\cvtag{ragink}{ragbg}{RAG}}
+\newcommand{\tagagents}{\cvtag{agentink}{agentbg}{Agents}}
+\newcommand{\tagrl}{\cvtag{rlink}{rlbg}{Reinforcement Learning}}
+\newcommand{\tagdistill}{\cvtag{distillink}{distillbg}{Distillation}}
+\newcommand{\tagrobust}{\cvtag{robustink}{robustbg}{Robustness}}
+\newcommand{\tagexpert}{\cvtag{expertink}{expertbg}{Expert Matching}}
+\expandafter\def\csname topics2605.27865\endcsname{\tagexpert\,\tagrl\,\tagretrieval}
+\expandafter\def\csname topics2605.28424\endcsname{\tagrl\,\tagrobust}
+\expandafter\def\csname topics2601.04794\endcsname{\tagagents}
+\expandafter\def\csname topics2601.19637\endcsname{\tagexpert\,\tagretrieval}
+\expandafter\def\csname topics2503.06567\endcsname{\tagrag\,\tagretrieval\,\taggraph}
+\expandafter\def\csname topics2507.01050\endcsname{\tagrl\,\tagrobust}
+\expandafter\def\csname topics2412.15268\endcsname{\tagrag\,\tagretrieval\,\taggraph\,\tagrobust}
+\expandafter\def\csname topics2505.24226\endcsname{\tagrag\,\tagretrieval\,\taggraph}
+\expandafter\def\csname topics2605.27881\endcsname{\tagagents\,\tagrl}
+\expandafter\def\csname topics2607.07548\endcsname{\tagagents\,\tagretrieval}
+\expandafter\def\csname topics2601.04525\endcsname{\tagrag\,\tagrl\,\tagrobust}
+\expandafter\def\csname topics2609.29142\endcsname{\tagdistill\,\tagrl}
+\expandafter\def\csname topics2505.12027\endcsname{\cvtag{graphink}{graphbg}{Graph Learning}}
+\expandafter\def\csname topics2606.22557\endcsname{\tagagents}
+\newcommand{\papertags}[1]{\csname topics#1\endcsname}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\hyphenpenalty=10000
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\fontsize{8.5}{10}\selectfont\color{muted}\textit{Yibo Zhao}\enspace |\enspace Curriculum Vitae}
+\fancyfoot[R]{\fontsize{8.5}{10}\selectfont\color{muted}\thepage}
+\setlength{\footskip}{8mm}
+\newcommand{\weblink}[2]{\href{#1}{\uline{#2}}}
+\newcommand{\school}[2]{{\fontsize{12}{14}\selectfont\bfseries #1}\hfill{\fontsize{9.5}{11}\selectfont\color{muted}#2}\par}
+\newenvironment{coursework}{\begingroup\fontsize{9.5}{11.4}\selectfont\color{muted}\RaggedRight}{\par\endgroup}
+\newcommand{\sep}{\enspace{\color{rulegray}\textperiodcentered}\enspace}
+\newcommand{\cvsection}[1]{\par\addvspace{8pt}\needspace{4\baselineskip}%
+  {\fontsize{12}{14}\selectfont\scshape\addfontfeatures{LetterSpace=1.6}\color{accent}#1}\enspace
+  {\color{rulegray}\leaders\hrule height .3pt\hfill\kern0pt}\par\vspace{4pt}}
+\newcommand{\theme}[1]{\par\addvspace{6pt}\needspace{6\baselineskip}%
+  {\fontsize{10.3}{14.5}\selectfont\bfseries\color{accent}#1}\par\vspace{2pt}}
+\newcommand{\project}[4]{\par\addvspace{2pt}\needspace{5\baselineskip}%
+  \textbf{#2}\enspace\papertags{#1}\hfill{\fontsize{9}{11}\selectfont\color{muted}#3\sep\weblink{https://arxiv.org/abs/#1}{Paper}}\par\vspace{1pt}%
+  {\RaggedRight #4\par}}
+\newenvironment{cvpoints}{\begin{itemize}[leftmargin=1.05em,labelsep=.45em,topsep=1pt,partopsep=0pt,itemsep=1pt,parsep=0pt,label={\raisebox{.15ex}{\tiny\textbullet}}]}{\end{itemize}}
+\newcommand{\me}{\textbf{Yibo Zhao}}
+\newcommand{\eq}{\textsuperscript{*}}
+\newcommand{\pub}[6]{\par\addvspace{3pt}\needspace{3\baselineskip}%
+  {\RaggedRight\href{#2}{\textbf{#3}}\par
+  #4\par {\fontsize{9.2}{11}\selectfont\itshape\color{muted}#5}\quad\papertags{#1}\par
+  \if\relax\detokenize{#6}\relax\else{\fontsize{9.4}{10.8}\selectfont\textit{Contribution:} #6\par}\fi}}
+\begin{document}
+\fontsize{10.5}{12.5}\selectfont
+{\centering {\namefont\fontsize{29}{33}\selectfont Yibo Zhao}\par\vspace{4pt}
+{\fontsize{9}{11}\selectfont\color{muted}%
+\weblink{mailto:yibozhao@stu.ecnu.edu.cn}{yibozhao@stu.ecnu.edu.cn}\sep Shanghai, China\sep
+\weblink{https://yibozhao624.github.io/}{Website}\sep
+\weblink{https://github.com/yibozhao624}{GitHub}\sep
+\weblink{https://scholar.google.com/citations?user=gaDH26EAAAAJ}{Google Scholar}}\par}\vspace{2pt}
+
+\cvsection{Education}
+\school{East China Normal University}{Sep. 2024 -- Present}
+Master of Engineering in Big Data Technology and Engineering\par
+School of Data Science and Engineering. Expected graduation: June 2027.\par
+Advisor: \weblink{https://lixiang3776.github.io/}{Prof. Xiang Li}, PLANING Lab.\par\vspace{3pt}
+\begin{coursework}
+\textit{Selected coursework:} Statistical Inference (\textbf{4.0/4.0}); Large-scale Data Processing System (3.7/4.0); Deep Learning and Reinforcement Learning (3.7/4.0); High-performance and Parallel Computing (3.7/4.0).
+\end{coursework}
+\vspace{4pt}
+\school{East China Normal University}{Sep. 2020 -- June 2024}
+Bachelor of Arts and Bachelor of Engineering (dual degree)\par
+Journalism and Data Science, School of Communication.\par
+\vspace{3pt}
+\begin{coursework}
+\textit{Selected coursework (all \textbf{4.0/4.0}):} Data Structures; Probability and Mathematical Statistics; Statistics \& Machine Learning; Contemporary Artificial Intelligence; Natural Language Processing.\par
+\textit{Thesis (\textbf{4.0/4.0}):} Multimodal News Recommendation System.
+\end{coursework}
+
+\cvsection{Research Interests}
+{\RaggedRight\renewcommand{\tagfontsize}{9}\fontsize{10.5}{14.5}\selectfont
+I study how language models acquire information through \tagretrieval\ and \tagexpert, use evidence through \tagrag\ (including \taggraph), and solve tasks through \tagagents\ and \tagrl. I also study \tagdistill\ to transfer learned capabilities and \tagrobust\ under distribution shift and imperfect evidence.\par}
+
+\enlargethispage{9pt}
+\cvsection{Publications}
+{\footnotesize\eq\ Equal contribution; my name is in bold. Paper titles are clickable.}\par
+{\fontsize{9.9}{11}\selectfont
+\pub{2505.12027}{https://neurips.cc/virtual/2026/loc/sydney/poster/151952}{Relation-Aware Graph Foundation Model}{Jianxiang Yu, Jiapeng Zhu, \me, Hao Qian, Ziqi Liu, Zhiqiang Zhang, Xiang Li.}{NeurIPS 2026}{}
+\pub{2605.27865}{https://aclanthology.org/2026.emnlp-main.2227/}{MERIT: Matching Expertise via Rubric-Informed Training for Reviewer Assignment}{Zixuan Yang, \me, Weicong Liu, Xiang Li.}{EMNLP 2026, Main Conference}{Led experimental design, wrote the introduction, and reviewed the manuscript.}
+\pub{2606.22557}{https://aclanthology.org/2026.emnlp-main.2451/}{MacAgentBench: Benchmarking AI Agents on Real-World macOS Desktop}{Yikun Fu\eq, Bowen Fu\eq, Zhenyu Wu, Shuang Cheng, Xiaowei Sun, Bowen Yang, Zehao Li, \me, Zichen Ding, Zhoumianze Liu, Shijie Wang, Biqing Qi, Bowen Zhou.}{EMNLP 2026, Main Conference}{}
+\pub{2605.28424}{https://aclanthology.org/2026.findings-emnlp.917/}{Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution\newline Generalization in Agentic Reinforcement Learning}{Jiapeng Zhu, Jianxiang Yu, \me, Chengcheng Han, Qi Gu, Xunliang Cai, Xiang Li, Weining Qian.}{Findings of EMNLP 2026}{Contributed to research discussions and manuscript writing.}
+\pub{2601.04794}{https://aclanthology.org/2026.findings-emnlp.2283/}{APEX: Academic Poster Editing Agentic Expert}{Chengxin Shi\eq, Qinnan Cai\eq, Zeyuan Chen\eq, Long Zeng\eq, \me, Jing Yu, Jianxiang Yu, Xiang Li.}{Findings of EMNLP 2026}{Provided feedback on the work.}
+\pub{2601.19637}{https://aclanthology.org/2026.acl-long.2035/}{RATE: Reviewer Profiling and Annotation-free Training for Expertise Ranking in Peer Review Systems}{Weicong Liu\eq, Zixuan Yang\eq, \me, Xiang Li.}{ACL 2026, Main Conference}{Led experimental design and all manuscript writing.}
+\pub{2503.06567}{https://arxiv.org/abs/2503.06567}{Human Cognition Inspired RAG with Knowledge Graph for Complex Problem Solving}{Yao Cheng, \me, Jiapeng Zhu, Yao Liu, Xing Sun, Xiang Li.}{AAAI 2026}{Contributed to research discussions and ran baseline experiments.}
+\pub{2507.01050}{https://aclanthology.org/2025.emnlp-main.1636/}{Text Detoxification: Data Efficiency, Semantic Preservation and Model Generalization}{Jing Yu\eq, \me\eq, Jiapeng Zhu, Wenming Shao, Bo Pang, Zhao Zhang, Xiang Li.}{EMNLP 2025, Main Conference}{Proposed the research topic; led experimental design and manuscript writing.}
+\pub{2412.15268}{https://aclanthology.org/2025.findings-acl.1270/}{Enhancing LLM-based Hatred and Toxicity Detection with Meta-Toxic Knowledge Graph}{\me, Jiapeng Zhu, Can Xu, Yao Liu, Xiang Li.}{Findings of ACL 2025}{Proposed and implemented a meta-toxic graph and retrieval framework; a senior collaborator guided experiments and writing. Improved OOD robustness and reduced false positives in cross-dataset toxicity detection.}
+}
+
+\newpage
+\cvsection{Selected Research Experience}
+\theme{1. Acquiring External Information}
+\project{2505.24226}{E\textsuperscript{2}GraphRAG}{First author; preprint}{%
+\begin{cvpoints}
+\item \textbf{Proposed a pipeline} combining lightweight entity extraction, a summary tree, and adaptive local/global retrieval to reduce both indexing and retrieval costs in graph-based RAG.
+\item Achieved a \textbf{Pareto-optimal cost--performance trade-off} among evaluated methods, with up to 10-fold faster indexing than GraphRAG and 100-fold faster retrieval than LightRAG; led evaluation and writing.
+\end{cvpoints}}
+
+\theme{2. Learning to Use Information in Tasks}
+\project{2605.27881}{Search-Agent Training: A Controlled Study}{First author; preprint}{%
+\begin{cvpoints}
+\item To isolate what improves search-agent training, reproduced methods and led \textbf{controlled comparisons} of retrieval corpora, outcome/process rewards, and training protocols across three base models.
+\item Found that repairing corpus coverage yielded larger gains than algorithm choice; outcome rewards remained competitive in most settings, while simply increasing search budgets did not reliably improve performance.
+\end{cvpoints}}
+\project{2607.07548}{Think Big, Search Small}{Co-first author; preprint}{%
+\begin{cvpoints}
+\item \textbf{Proposed the research topic} of allocating model capacity in multi-agent search, where a main agent delegates sub-queries to search executors. Designed experiments across five multi-hop QA benchmarks, \textbf{structured the paper around three research questions}, and wrote the introduction.
+\item Identified delegation as the bottleneck; a distilled 1.7B executor matched a frontier sub-agent's accuracy with 37\% fewer sub-agent tokens.
+\end{cvpoints}}
+\project{2601.04525}{GRACE}{First author; preprint}{%
+\begin{cvpoints}
+\item To teach RAG systems when to answer from retrieved evidence and when to abstain, built a pipeline that controls evidence availability, designed \textbf{gated rewards} for evidence assessment and answering, and integrated RL training into verl.
+\item Improved evidence-based answering and abstention on two benchmarks using 10\% of prior annotation costs.
+\end{cvpoints}}
+
+\theme{3. Distilling Experience for Future Tasks}
+\project{2609.29142}{S\textsuperscript{2}D-OPD: Selective On-Policy Distillation}{Co-first author; preprint}{%
+\begin{cvpoints}
+\item Studied direct on-policy distillation: transferring RL-induced improvements from a smaller teacher to a larger student using the student's own rollouts. \textbf{Provided the mathematical motivation} for selective supervision, designed and ran experiments, analyzed results, and wrote the paper.
+\item The method retains supervision on the \textbf{top 10\% of states} per response, ranked by Jensen--Shannon divergence (JSD) between the teacher's post-RL and pre-RL reference checkpoints. It matched or outperformed dense Direct-OPD across eight teacher--student settings without extra forward passes.
+\end{cvpoints}}
+
+\cvsection{Internship Experience}
+\textbf{Shanghai AI Laboratory, LLM Center}\hfill{\fontsize{9.5}{11}\selectfont\color{muted} Dec. 2025 -- Sep. 2026}\par
+\textit{Research Intern in Post-Training}\hfill{\fontsize{9.5}{11}\selectfont\color{muted} Mentor: \weblink{https://heroding77.github.io/}{Zichen Ding}}\par
+{\RaggedRight Conducted the search-agent training study above; contributed to \weblink{https://arxiv.org/abs/2603.19191}{OS-Themis}, a critic framework for GUI-agent rewards; participated in GUI data processing for \weblink{https://arxiv.org/abs/2608.13505}{Intern-S2-Preview}.\par}
+
+\cvsection{Technical Skills}
+\textbf{Model training and fine-tuning:} PyTorch, verl, LLaMA-Factory.\par
+\textbf{LLM inference:} vLLM.\qquad\textbf{Vector similarity search:} Faiss.\par
+\textbf{Experiment and development tools:} Git, Linux, Bash, Weights \& Biases.
+
+\cvsection{Academic Service and Languages}
+\textbf{Reviewer:} ICLR 2027; The Web Conference 2027; KDD 2027 (Cycle 1); COLM 2026; ARR.\par
+\textbf{Teaching Assistant:} Contemporary Artificial Intelligence, ECNU, Fall 2025 and Fall 2026.\par
+\textbf{English:} IELTS, overall band 7.0.
+
+\cvsection{Honors and Scholarships}
+\textbf{National Scholarship (Graduate Students)}\hfill{\fontsize{9.5}{11}\selectfont\color{muted} 2025--2026}\par
+\textbf{Bold Exploration Corporate Scholarship}\hfill{\fontsize{9.5}{11}\selectfont\color{muted} 2024--2025}
+
+\end{document}
